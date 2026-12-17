@@ -1,0 +1,19 @@
+/* Sign-in, users and data editor. Uses the original palette from style.css. */
+.signin{min-height:100vh;display:grid;place-items:center;padding:20px;background:linear-gradient(175deg,var(--nav) 0%,var(--nav-deep) 100%)}
+.signin-card{width:min(410px,100%);margin:0;padding:22px 32px 28px;background:#fff;border-radius:8px;border-bottom:5px solid var(--gold);box-shadow:0 14px 40px #07153555}
+.signin-card img{display:block;width:100%;height:auto;margin:-6px 0 -4px}.signin-card h1{font-size:25px}
+.signin-card form{display:grid;gap:15px;margin:22px 0 14px}.signin-card button{min-height:46px}
+.form-error{margin:0;color:var(--red);font-size:14px;font-weight:600}.form-error:empty{display:none}
+button:disabled{opacity:.55;cursor:not-allowed}
+button.danger{border:1px solid #e3b6bd;border-radius:6px;padding:9px 13px;background:#fff;color:var(--red);font-size:14px;font-weight:600}button.danger:hover{background:#fcf0f2}
+.account{white-space:nowrap}
+.row-actions{display:flex;gap:8px;justify-content:flex-end}.row-actions button{padding:6px 10px;font-size:13px}
+.form-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
+.left th,.left td,.left td:last-child,.left th:last-child{text-align:left}.left .wrap{text-align:left}.wrap{white-space:normal;overflow-wrap:anywhere;min-width:170px}
+.edit-table input{min-height:38px;padding:6px 10px;text-align:right;width:190px}.edit-table input.changed{border-color:var(--gold);background:#faf7f0}
+dialog{border:0;border-radius:8px;border-top:4px solid var(--gold);padding:24px;width:min(440px,calc(100vw - 28px));color:var(--ink);box-shadow:0 18px 60px #07153555}dialog::backdrop{background:#0b204880}
+dialog form{display:grid;gap:14px;margin-top:14px}.dialog-actions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+#toast{position:fixed;right:20px;bottom:20px;z-index:20;background:var(--nav);color:#fff;border-left:4px solid var(--gold);border-radius:5px;padding:12px 17px;font-size:15px}
+@media(max-width:1080px){.form-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.form-grid{grid-template-columns:1fr}.edit-table input{width:130px}.account .who,#openCsv{display:none}#signout{white-space:nowrap}}
+@media(max-width:720px){.breadcrumb{display:none}}
